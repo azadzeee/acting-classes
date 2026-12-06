@@ -3,13 +3,15 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>AZAD ZEE</title>
 
-<meta name="description" content="AZAD ZEE - Bollywood to Hollywood. Cinematographer, Actor, Director, Videographer, Dialogue Writer, Script Writer and Content Creator. Batla House, Jamia Nagar, Okhla, Delhi, Chandpur Bijnor, Uttar Pradesh, Kuwait, Dubai, Germany and Edinburgh.">
+<meta name="description" content="AZAD ZEE - Bollywood to Hollywood. Cinematographer, Actor, Director, Videographer, Script Writer and Content Creator. Chandpur Bijnor Uttar Pradesh, Jamia Nagar Okhla Delhi, Kuwait, Dubai, Germany and Edinburgh.">
 
-<meta name="keywords" content="Azad Zee, Bollywood, Hollywood, Acting, Cinematography, Direction, Chandpur Bijnor, Uttar Pradesh, Jamia Nagar, Okhla, Batla House, Delhi, Kuwait, Dubai, Germany, Edinburgh">
+<meta name="keywords" content="Azad Zee, Bollywood, Hollywood, Acting, Cinematography, Chandpur, Bijnor, Uttar Pradesh, Jamia Nagar, Okhla, Batla House, Delhi, Kuwait, Dubai, Germany, Edinburgh">
+
+<meta name="theme-color" content="#301550">
 
 <style>
 
@@ -23,39 +25,49 @@ scroll-behavior:smooth;
 
 body{
 margin:0;
-color:#f4efff;
 font-family:Arial,sans-serif;
+color:#fff;
+background:#0d0817;
+overflow-x:hidden;
+}
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+z-index:-1;
 background:
-radial-gradient(ellipse at 10% 25%,#35205288,transparent 45%),
-radial-gradient(ellipse at 90% 65%,#104c3c66,transparent 48%),
-#0b0814;
+radial-gradient(ellipse at 10% 20%,#66339980,transparent 55%),
+radial-gradient(ellipse at 90% 70%,#167b5680,transparent 55%),
+radial-gradient(ellipse at 50% 50%,#423060,transparent 65%),
+#0d0817;
 }
 
 a{
-color:inherit;
 text-decoration:none;
+color:inherit;
 }
 
 header{
 position:sticky;
 top:0;
 z-index:100;
-background:#180d2bed;
-backdrop-filter:blur(15px);
-border-bottom:1px solid #9364d5;
+padding:16px 5%;
 display:flex;
 align-items:center;
 justify-content:space-between;
-padding:15px 5%;
-gap:12px;
 flex-wrap:wrap;
+gap:15px;
+background:#180d2bee;
+backdrop-filter:blur(20px);
+border-bottom:1px solid #9560dc;
 }
 
 .brand{
-font-size:26px;
+font-size:27px;
+font-weight:900;
 letter-spacing:5px;
-color:#baf5d5;
-font-weight:bold;
+color:#d8b5ff;
 }
 
 nav{
@@ -65,49 +77,53 @@ flex-wrap:wrap;
 font-size:13px;
 }
 
-button,.btn{
+nav a:hover{
+color:#00ff99;
+}
+
+.btn,button{
 display:inline-flex;
 align-items:center;
 justify-content:center;
 padding:14px 20px;
-border:1px solid #a77ce5;
-border-radius:8px;
-background:linear-gradient(125deg,#6941b5,#49217e);
-color:#fff;
+border:1px solid #aa76e9;
+border-radius:9px;
+background:linear-gradient(135deg,#7136b7,#34145f);
+color:white;
 font-weight:bold;
-cursor:pointer;
 font-size:13px;
-transition:0.3s;
+cursor:pointer;
+transition:.3s;
 }
 
-button:hover,.btn:hover{
-box-shadow:0 0 25px #a77ce577;
-transform:translateY(-2px);
+.btn:hover,button:hover{
+transform:translateY(-3px);
+box-shadow:0 0 25px #9d4eff88;
 }
 
-.outline{
-background:#102c27;
-color:#baf5d5;
-border-color:#62b995;
+.green{
+background:linear-gradient(135deg,#126c4c,#103b30);
+border-color:#00cc88;
 }
 
 .slider{
 overflow:hidden;
-background:#1c122d;
+background:#100b1d;
+border-bottom:1px solid #7143a0;
 }
 
 .track{
 display:flex;
 width:max-content;
-animation:slide 25s linear infinite;
-gap:5px;
+animation:slide 22s linear infinite;
 }
 
 .track img{
-width:min(58vw,650px);
-height:clamp(150px,24vw,300px);
+width:clamp(260px,45vw,600px);
+height:clamp(160px,23vw,300px);
 object-fit:cover;
 display:block;
+padding-right:5px;
 }
 
 .slider:hover .track{
@@ -115,58 +131,72 @@ animation-play-state:paused;
 }
 
 @keyframes slide{
+from{
+transform:translateX(0);
+}
 to{
 transform:translateX(-50%);
 }
 }
 
+/* CINEMATIC HERO */
+
 .hero{
 position:relative;
 isolation:isolate;
 display:grid;
-grid-template-columns:minmax(0,1.4fr) minmax(0,.75fr);
+grid-template-columns:1.4fr 1fr;
 align-items:center;
-gap:35px;
-padding:85px 6%;
-background:
-radial-gradient(ellipse at 15% 15%,#7442b677,transparent 60%),
-radial-gradient(ellipse at 90% 80%,#1b785c77,transparent 55%),
-#110c20;
+gap:45px;
+padding:90px 6%;
 overflow:hidden;
+background:
+radial-gradient(ellipse at 15% 25%,#66339988,transparent 65%),
+radial-gradient(ellipse at 85% 75%,#146c5088,transparent 60%);
 }
 
-.hero:before{
-content:"";
+.smoke{
 position:absolute;
-inset:0;
+inset:-40%;
 z-index:-1;
-background:
-radial-gradient(ellipse at 25% 80%,#b8a1e52b,transparent 55%),
-radial-gradient(ellipse at 75% 10%,#b9f9d525,transparent 50%);
-filter:blur(28px);
 pointer-events:none;
+background:
+radial-gradient(ellipse at 30% 40%,#a17bd133,transparent 35%),
+radial-gradient(ellipse at 70% 60%,#4edca733,transparent 35%);
+filter:blur(55px);
+animation:smokeMove 12s ease-in-out infinite alternate;
+}
+
+@keyframes smokeMove{
+from{
+transform:translate(-5%,-5%) rotate(-10deg);
+}
+to{
+transform:translate(5%,5%) rotate(10deg);
+}
 }
 
 .eyebrow{
-color:#baf5d5;
-letter-spacing:4px;
+color:#a9f5ce;
 font-size:12px;
+letter-spacing:4px;
+font-weight:bold;
 }
 
 h1{
-font-size:clamp(48px,9vw,145px);
-letter-spacing:3px;
+font-size:clamp(55px,10vw,150px);
 line-height:1;
-margin:20px 0;
-background:linear-gradient(135deg,#f7edff,#c39afc 55%,#a4f1c8);
+letter-spacing:3px;
+margin:22px 0;
+background:linear-gradient(135deg,#fff,#c08aff,#7affc2);
 -webkit-background-clip:text;
 background-clip:text;
 color:transparent;
 }
 
 h2{
-font-size:clamp(26px,4vw,46px);
-margin:15px 0 24px;
+font-size:clamp(25px,4vw,44px);
+margin:20px 0;
 }
 
 .hero h2{
@@ -174,33 +204,14 @@ letter-spacing:3px;
 }
 
 p{
-line-height:1.8;
-color:#ddd4e8;
-}
-
-.portrait{
-margin:0;
-max-width:450px;
-justify-self:center;
-width:100%;
-padding:5px;
-border:1px solid #b88af0;
-border-radius:22px;
-background:linear-gradient(145deg,#7846b8,#1c7756);
-box-shadow:0 0 55px #8c50d655,0 0 80px #4be3a32b;
-}
-
-.portrait img{
-display:block;
-width:100%;
-height:auto;
-border-radius:17px;
+line-height:1.85;
+color:#ded4ec;
 }
 
 .actions{
 display:flex;
-gap:12px;
 justify-content:center;
+gap:12px;
 flex-wrap:wrap;
 margin:25px 0;
 }
@@ -209,80 +220,175 @@ margin:25px 0;
 justify-content:flex-start;
 }
 
+/* ROUND NEON PROFILE */
+
+.profile{
+position:relative;
+width:min(360px,78vw);
+aspect-ratio:1;
+margin:30px auto 65px;
+isolation:isolate;
+}
+
+.neon-ring{
+position:absolute;
+inset:0;
+border-radius:50%;
+background:conic-gradient(
+#1b0c30,
+#9d00ff,
+#e3baff,
+#00ff88,
+#00eaff,
+#1b0c30,
+#1b0c30
+);
+animation:neonSpin 2.5s linear infinite;
+}
+
+.neon-ring::before{
+content:"";
+position:absolute;
+inset:-8px;
+border-radius:50%;
+background:inherit;
+filter:blur(20px);
+opacity:.85;
+}
+
+@keyframes neonSpin{
+to{
+transform:rotate(360deg);
+}
+}
+
+.profile-photo{
+position:absolute;
+inset:8px;
+width:calc(100% - 16px);
+height:calc(100% - 16px);
+object-fit:cover;
+object-position:center 12%;
+border-radius:50%;
+border:5px solid #120b22;
+background:#24153b;
+}
+
+/* ORIGINAL BLUE SIGNATURE */
+
+.signature{
+position:absolute;
+bottom:-25px;
+right:-10px;
+width:65%;
+height:auto;
+transform:rotate(-10deg);
+z-index:5;
+filter:drop-shadow(0 0 3px white);
+pointer-events:none;
+}
+
+.profile-name{
+position:absolute;
+bottom:-60px;
+width:100%;
+text-align:center;
+font-size:17px;
+font-weight:bold;
+letter-spacing:5px;
+color:#d9b8ff;
+}
+
+/* WEBSITE SECTIONS */
+
 section{
-max-width:1250px;
+max-width:1300px;
 margin:auto;
 padding:65px 5%;
 }
 
+.quote{
+padding:35px;
+background:linear-gradient(135deg,#402064,#123f31);
+border-left:5px solid #00ff99;
+border-radius:12px;
+font-size:clamp(23px,3vw,38px);
+line-height:1.5;
+box-shadow:0 0 30px #66339933;
+}
+
 .grid{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-gap:20px;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:22px;
 }
 
 .tile{
-background:linear-gradient(145deg,#211333,#102a25);
-border:1px solid #64468b;
-border-radius:12px;
+background:linear-gradient(145deg,#27143e,#102c25);
+border:1px solid #69469a;
+border-radius:15px;
 overflow:hidden;
-transition:0.3s;
+transition:.3s;
 }
 
 .tile:hover{
-transform:translateY(-5px);
-box-shadow:0 0 25px #66339966;
+transform:translateY(-6px);
+box-shadow:0 0 30px #9d4eff66;
+border-color:#00d98c;
 }
 
 .tile img{
 width:100%;
-height:190px;
+height:200px;
 object-fit:cover;
+display:block;
 }
 
 .tile div{
-padding:22px;
+padding:24px;
 }
 
 .tile h3{
-color:#baf5d5;
 margin:0;
+color:#a9f5ce;
+font-size:22px;
 }
 
 .tile p{
 font-size:14px;
 }
 
-.quote{
-background:linear-gradient(110deg,#28163f,#133b30);
-border-left:4px solid #8ee6b6;
+.contact{
 padding:30px;
-font-size:clamp(22px,3vw,36px);
-line-height:1.5;
-border-radius:10px;
+background:linear-gradient(135deg,#28153e,#113c30);
+border:1px solid #9363cb;
+border-radius:15px;
+overflow-wrap:anywhere;
 }
 
-.contact{
-background:linear-gradient(145deg,#211333,#102a25);
-border:1px solid #64468b;
-padding:25px;
-border-radius:12px;
-overflow-wrap:anywhere;
+.contact strong{
+color:#b7f5d6;
 }
 
 iframe{
 width:100%;
-height:350px;
+height:360px;
 border:0;
 border-radius:12px;
 margin-top:20px;
 }
 
 footer{
+padding:50px 5% 80px;
 text-align:center;
-padding:40px 5%;
-background:radial-gradient(ellipse at center,#3a205b,#100b1b 75%);
-border-top:1px solid #8056b0;
+background:
+radial-gradient(ellipse at center,#402060,#100b1b 75%);
+border-top:1px solid #9d4eff;
+}
+
+.small{
+font-size:12px;
+color:#bbb;
 }
 
 .float{
@@ -291,50 +397,52 @@ bottom:18px;
 right:18px;
 z-index:200;
 background:#25d366;
-color:#071c10;
 border:0;
-box-shadow:0 4px 20px #0008;
+color:#071c10;
+box-shadow:0 0 25px #25d36666;
 }
 
-.small{
-font-size:12px;
-color:#bbb;
-}
+/* MOBILE DESIGN */
 
 @media(max-width:700px){
 
 header{
 position:relative;
+justify-content:center;
 }
 
 .hero{
 grid-template-columns:1fr;
 text-align:center;
-gap:24px;
-padding:55px 4%;
+padding:45px 5%;
+gap:20px;
 }
 
 .hero .actions{
 justify-content:center;
 }
 
-.portrait{
-max-width:320px;
+.profile{
+width:min(290px,75vw);
 }
 
-.hero h1{
-font-size:clamp(48px,14vw,100px);
+h1{
+font-size:clamp(48px,14vw,90px);
 }
 
-nav{
-gap:10px;
+section{
+padding:45px 5%;
+}
+
+.contact{
+padding:20px;
 }
 
 }
 
 @media(prefers-reduced-motion:reduce){
 
-.track{
+.track,.neon-ring,.smoke{
 animation:none;
 }
 
@@ -355,7 +463,9 @@ scroll-behavior:auto;
 
 <header>
 
-<a class="brand" href="#">AZAD ZEE</a>
+<a class="brand" href="#">
+AZAD ZEE
+</a>
 
 <nav>
 <a href="#vision">MY VISION</a>
@@ -371,11 +481,14 @@ scroll-behavior:auto;
 
 <!-- SONG -->
 
-<audio id="song" autoplay loop preload="metadata"
+<audio id="song"
+autoplay
+loop
+preload="metadata"
 src="https://cdn.uploadtourl.com/ce9989be_WhatsApp_Video_2026-12-06.mp3">
 </audio>
 
-<!-- HEADER SLIDER -->
+<!-- HEADER CINEMATIC SLIDER -->
 
 <div class="slider">
 <div class="track" id="toptrack"></div>
@@ -383,11 +496,13 @@ src="https://cdn.uploadtourl.com/ce9989be_WhatsApp_Video_2026-12-06.mp3">
 
 <main>
 
-<!-- HERO SECTION -->
+<!-- MAIN HERO -->
 
 <div class="hero">
 
-<div class="hero-copy">
+<div class="smoke"></div>
+
+<div>
 
 <div class="eyebrow">
 INDIA • DREAMS WITHOUT BORDERS
@@ -397,7 +512,15 @@ INDIA • DREAMS WITHOUT BORDERS
 
 <h2>BOLLYWOOD TO HOLLYWOOD</h2>
 
-<p>THE JOURNEY IS YET TO BE WRITTEN.</p>
+<p>
+THE JOURNEY IS YET TO BE WRITTEN.
+</p>
+
+<p>
+CINEMATOGRAPHER • ACTOR • DIRECTOR
+<br>
+WRITER • VIDEOGRAPHER • CONTENT CREATOR
+</p>
 
 <div class="actions">
 
@@ -405,7 +528,7 @@ INDIA • DREAMS WITHOUT BORDERS
 EXPLORE MY CRAFT
 </a>
 
-<a class="btn outline"
+<a class="btn green"
 href="https://www.instagram.com/_azadzee/"
 target="_blank" rel="noopener">
 INSTAGRAM
@@ -415,14 +538,27 @@ INSTAGRAM
 
 </div>
 
-<!-- ORIGINAL PHOTO -->
+<!-- ROUND PHOTO WITH NEON LIGHT -->
 
-<figure class="portrait">
+<div class="profile">
 
-<img src="azad.jpg"
-alt="AZAD ZEE">
+<div class="neon-ring"></div>
 
-</figure>
+<img
+class="profile-photo"
+src="azad.jpg"
+alt="AZAD ZEE Profile">
+
+<img
+class="signature"
+src="signature.png"
+alt="Azad Zee Original Signature">
+
+<div class="profile-name">
+AZAD ZEE
+</div>
+
+</div>
 
 </div>
 
@@ -435,7 +571,7 @@ alt="AZAD ZEE">
 </div>
 
 <h2>
-A DREAM. A JOURNEY. A PREDICTION OF MY OWN FUTURE.
+MY FUTURE. MY DREAM. MY PREDICTION.
 </h2>
 
 <div class="quote">
@@ -448,6 +584,7 @@ Ab bas duniya ko dikhana baaki hai.
 <p>
 
 Bollywood se Hollywood tak ka safar abhi baaki hai.
+
 Kaise hoga, kab hoga, kahan se shuru hoga,
 ye mujhe nahi pata.
 
@@ -462,6 +599,9 @@ Manzil kitni bhi door ho,
 khwaab kitna bhi bada ho,
 hausla kabhi kam nahi hone dunga.
 
+Shohrat mile ya na mile,
+koshish aakhri saans tak jaari rahegi.
+
 Khud par yakeen hai aur Allah par bharosa hai.
 
 </p>
@@ -474,12 +614,14 @@ to Jamia Nagar, Batla House, Okhla, New Delhi.
 From India to Kuwait, Dubai, Germany,
 Edinburgh and beyond.
 
-This is my ambition and the future
+This is my dream, my ambition and the future
 I am working towards.
 
 </p>
 
-<h2>THE BEST IS YET TO COME.</h2>
+<h2>
+THE BEST IS YET TO COME.
+</h2>
 
 </section>
 
@@ -491,13 +633,15 @@ I am working towards.
 02 / CREATIVE WORLD
 </div>
 
-<h2>MY CRAFT. MY PASSION.</h2>
+<h2>
+MY CRAFT. MY PASSION.
+</h2>
 
 <div class="grid" id="services"></div>
 
 </section>
 
-<!-- CONTACT DETAILS -->
+<!-- CONTACT SECTION -->
 
 <section id="contact">
 
@@ -505,7 +649,9 @@ I am working towards.
 03 / CONNECT WITH ME
 </div>
 
-<h2>LET'S CREATE SOMETHING CINEMATIC.</h2>
+<h2>
+LET'S CREATE SOMETHING CINEMATIC.
+</h2>
 
 <div class="contact">
 
@@ -571,25 +717,25 @@ LOCAL CALL
 LOCAL SMS
 </a>
 
-<a class="btn"
+<a class="btn green"
 href="https://wa.me/919457103214"
 target="_blank" rel="noopener">
 WHATSAPP LIVE CHAT
 </a>
 
-<a class="btn"
+<a class="btn green"
 href="https://wa.me/919457103214?text=Hello%20Azad%20Zee%2C%20I%20would%20like%20to%20call%20you."
 target="_blank" rel="noopener">
 WHATSAPP CALL
 </a>
 
-<a class="btn outline"
+<a class="btn"
 href="https://www.instagram.com/_azadzee/"
 target="_blank" rel="noopener">
 INSTAGRAM
 </a>
 
-<a class="btn outline"
+<a class="btn green"
 href="https://www.google.com/maps/dir/?api=1&destination=Batla+House+Chowk+Jamia+Nagar+Okhla+New+Delhi"
 target="_blank" rel="noopener">
 GET NAVIGATION
@@ -631,13 +777,21 @@ style="animation-direction:reverse">
 
 <footer>
 
-<div class="brand">AZAD ZEE</div>
+<div class="brand">
+AZAD ZEE
+</div>
 
-<h2>BOLLYWOOD TO HOLLYWOOD</h2>
+<h2>
+BOLLYWOOD TO HOLLYWOOD
+</h2>
 
-<p>ONE DREAM. ONE IDENTITY. AZAD ZEE.</p>
+<p>
+ONE DREAM. ONE IDENTITY. AZAD ZEE.
+</p>
 
-<p>THE BEST IS YET TO COME.</p>
+<p>
+THE BEST IS YET TO COME.
+</p>
 
 <div class="eyebrow">
 DEVELOPER SECTION
@@ -652,13 +806,13 @@ WEBSITE WALE
 </a>
 
 <a class="btn"
-style="font-size:17px"
+style="font-size:18px"
 href="https://demohub1q.blogspot.com/"
 target="_blank" rel="noopener">
 DEMO
 </a>
 
-<a class="btn"
+<a class="btn green"
 href="https://workfromhome1job.blogspot.com/"
 target="_blank" rel="noopener">
 WORK FROM HOME JOB
@@ -667,18 +821,14 @@ WORK FROM HOME JOB
 </div>
 
 <p class="small">
-
 Website banwane ke liye contact karein
 AZAD ZEE +91 9457103214
-
 </p>
 
 <p class="small">
-
 © 2026 AZAD ZEE.
 All Rights Reserved.
 Cinematic imagery for inspiration.
-
 </p>
 
 </footer>
@@ -693,7 +843,7 @@ WHATSAPP
 
 <script>
 
-const data=[
+const data = [
 
 [
 "Cinematography",
@@ -715,7 +865,7 @@ const data=[
 
 [
 "Direction",
-"Turning creative visions into meaningful visual stories.",
+"Turning creative visions into meaningful cinematic stories.",
 "1489599849927-2ee91cede3ba"
 ],
 
@@ -745,7 +895,7 @@ const data=[
 
 ];
 
-// IMAGE FUNCTION
+// CINEMATIC IMAGES
 
 function pic(id,alt){
 
@@ -786,7 +936,7 @@ track.appendChild(pic(img,name));
 
 }
 
-// SERVICE CARDS
+// SERVICES
 
 for(const [name,desc,img] of data){
 
@@ -817,7 +967,7 @@ document.getElementById("services")
 
 }
 
-// SONG PLAYER
+// AZAD ZEE SONG PLAYER
 
 const song=document.getElementById("song");
 
@@ -853,7 +1003,7 @@ song.pause();
 
 };
 
-// AUTOMATIC MUSIC PLAYBACK
+// AUTOMATIC SONG PLAYBACK
 
 song.play().catch(sync);
 
