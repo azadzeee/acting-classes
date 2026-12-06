@@ -1,85 +1,111 @@
 
 <style>
-.profile {
+.azad-profile {
   position: relative;
-  width: min(380px, 75vw);
-  aspect-ratio: 1;
-  margin: 30px auto 70px;
+  width: 75vw;
+  max-width: 380px;
+  aspect-ratio: 1 / 1;
+  margin: 40px auto 80px;
   overflow: visible !important;
+  isolation: isolate;
+  box-sizing: border-box;
 }
 
-.profile-photo {
-  position: absolute;
-  inset: 8px;
-  width: calc(100% - 16px);
-  height: calc(100% - 16px);
-  object-fit: cover;
-  object-position: center 20%;
-  border-radius: 50%;
-  z-index: 2;
-}
-
-.neon-ring {
+/* Rotating neon border */
+.azad-neon-ring {
   position: absolute;
   inset: 0;
   border-radius: 50%;
   background: conic-gradient(
-    #9400ff,
-    #00ff99,
-    #00eaff,
-    #9400ff
+    #9400ff 0deg,
+    #00ff99 120deg,
+    #00eaff 240deg,
+    #9400ff 360deg
   );
-  animation: rotateNeon 2s linear infinite;
-  box-shadow: 0 0 35px #9400ff;
+  animation: azadNeonRotate 2s linear infinite;
+  box-shadow:
+    0 0 15px #9400ff,
+    0 0 30px #00eaff,
+    0 0 45px #9400ff;
+  z-index: 1;
 }
 
-@keyframes rotateNeon {
+/* Profile photo */
+.azad-profile-photo {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  width: calc(100% - 14px) !important;
+  height: calc(100% - 14px) !important;
+  max-width: none !important;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 50% !important;
+  display: block;
+  background: #111;
+  z-index: 2;
+  margin: 0 !important;
+}
+
+/* Signature */
+.azad-signature {
+  position: absolute;
+  width: 65% !important;
+  height: auto !important;
+  right: -10px;
+  bottom: -20px;
+  z-index: 5;
+  transform: rotate(-12deg);
+  filter: drop-shadow(0 0 4px white);
+  border-radius: 0 !important;
+  background: transparent !important;
+  pointer-events: none;
+}
+
+/* Rotation animation */
+@keyframes azadNeonRotate {
+  from {
+    transform: rotate(0deg);
+  }
   to {
     transform: rotate(360deg);
   }
 }
 
-.signature {
-  position: absolute;
-  width: 65%;
-  height: auto;
-  right: -10px;
-  bottom: -20px;
-  z-index: 10;
-  transform: rotate(-12deg);
-  filter: drop-shadow(0 0 3px white);
-  border-radius: 0;
+/* Mobile responsive */
+@media screen and (max-width: 480px) {
+  .azad-profile {
+    width: 72vw;
+    margin: 35px auto 65px;
+  }
+
+  .azad-signature {
+    right: -5px;
+    bottom: -15px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .neon-ring {
+  .azad-neon-ring {
     animation: none;
   }
 }
 </style>
 
-<script>
-document.addEventListener("DOMContentLoaded", function(){
+<div class="azad-profile">
 
-  const profile = document.querySelector(".profile");
+  <div class="azad-neon-ring"></div>
 
-  if(profile){
+  <img
+    class="azad-profile-photo"
+    src="./azad.jpg"
+    alt="AZAD ZEE"
+  />
 
-    profile.innerHTML = `
-      <div class="neon-ring"></div>
+  <img
+    class="azad-signature"
+    src="./signature.png"
+    alt="AZAD ZEE Signature"
+  />
 
-      <img
-        class="profile-photo"
-        src="./azad.jpg"
-        alt="AZAD ZEE">
-
-      <img
-        class="signature"
-        src="./signature.png"
-        alt="AZAD ZEE Signature">
-    `;
-
-  }
-
-});
-</script>
+</div>
