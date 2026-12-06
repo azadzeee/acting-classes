@@ -1,0 +1,1 @@
+Upload index.html, azad.jpg and acting-course.pdf to the same GitHub Pages folder. Enable Pages from the branch root. Audio URL must return playable audio; autoplay and automatic PDF download may be blocked by browser. Illustrative external images require internet and are not verified. Manual PDF and audio controls are included.
