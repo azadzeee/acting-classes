@@ -1,0 +1,1 @@
+Open index.html in Chrome. Replace azad.jpg and signature.png with your own photo and transparent signature, keeping the exact filenames. Upload all three files to the same GitHub Pages folder. The included images are placeholders. This is a standalone profile page, not a modification of your original full website.
